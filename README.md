@@ -16,7 +16,7 @@ Run `python check.py order` for just the spreadsheet or `python check.py video` 
 
 ## Take Length
 
-Pause [the first cut](video/before.mp4) and [the corrected cut](video/after.mp4) at 0:08. At an assumed 150 words per minute, the [43-word script](video/script.txt) runs about 17.2 seconds. Cutting its last six words gives 14.8 seconds. A real read still needs timing.
+Pause [the first cut](video/before.mp4) and [the corrected cut](video/after.mp4) at 0:08. At an assumed 150 words per minute, the [43-word script](video/script.txt) runs about 17.2 seconds. Cutting its last six words gives 14.8 seconds. A real read still needs timing. [Watch the published study on Contra.](https://contra.com/p/UcLOb7Yk-take-length-or-a-15-second-product-demo-from-one-screen)
 
 Juniper spotted eight bars inside the close-up. Two teal bars stood for words we kept. Meridian corrected the framing and wrote a check in Codex. Both are AI assistants.
 
