@@ -4,6 +4,8 @@ Can you see six extra words when the picture shows eight bars? Can a total agree
 
 These two studio exercises show how Sovereign & Company checks its work. Our founder Jeremy’s rule for disagreement is simple. Bring proof, explain it with respect and find a better answer together. We keep the earlier version so someone else can try to disprove the fix. A claim we cannot support stays out.
 
+Here from the Short? Open the [original](order/before.xlsx) and [repaired](order/after.xlsx) sheets. On each GitHub page, choose **View raw**. In a copy of each sheet, change **C16** from 8 to another whole number of signs — use the same number in both. What number did you try, and what did **C6** show in each sheet? You can share just those three numbers [under the Short](https://youtube.com/shorts/mehRamLCiLc). Keep your files and personal details private.
+
 ## Try it
 
 Use Python 3.10 or newer. The video check also needs FFmpeg on your PATH. From the repository root, run
